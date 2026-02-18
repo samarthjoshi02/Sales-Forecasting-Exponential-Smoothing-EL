@@ -1,0 +1,15 @@
+Sales Forecast Report
+
+1. The monthly sales data shows fluctuations with an overall increasing trend over time.
+
+2. The forecasting model used was Exponential Smoothing to capture trend behavior.
+
+3. The model predicted future sales values for the next 6 months.
+
+4. Model Performance:
+   MAE = 30290.55711864152
+   MAPE = 34.28101917770728 %
+
+5. Forecasting results indicate that sales are expected to continue following similar patterns with moderate variation.
+
+6. Forecasting helps businesses in inventory planning, resource allocation, and strategic decision-making.
